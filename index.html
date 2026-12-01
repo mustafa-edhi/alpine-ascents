@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101713">
+    <title>Alpine Ascents | The Art of Mountaineering</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+
+<!-- CINEMATIC GSAP INTRO -->
+ 
+<div class="intro-screen" id="introScreen">
+
+    <div class="intro-card">
+
+        <div class="intro-title">
+            <span>ALPINE</span>
+            <span>ASCENTS</span>
+        </div>
+
+       
+
+        <div class="intro-card-bottom"></div>
+
+    </div>
+
+    <p class="intro-caption">
+        EXPLORE THE ALPINE ASCENTS
+    </p>
+
+    <div class="intro-arrow">⌄</div>
+
+</div>
+
+
+
+
+<!-- HEADER -->
+<header class="header" id="header">
+
+    <a href="#home" class="logo">
+        
+         <div class="logo-image">
+           <img src="images/Logo.jpg" alt="Alpine Ascents Logo">
+         </div>
+        
+        <span>ALPINE <b>ASCENTS</b>
+            <small>THE ART OF MOUNTAINEERING</small>
+        </span>
+    </a>
+
+    <div class="visitor">
+        VISITORS <strong id="visitorCount">0</strong>
+    </div>
+
+    <!-- THREE LINE TOGGLE BUTTON -->
+    <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- NAVIGATION -->
+    <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#history" class="nav-link">History</a>
+        <a href="#styles" class="nav-link">Styles</a>
+        <a href="#techniques" class="nav-link">Techniques</a>
+        <a href="#sheltering" class="nav-link">Sheltering</a>
+        <a href="#hazards" class="nav-link">Hazards</a>
+        <a href="#records" class="nav-link">Records</a>
+        <a href="#clubs" class="nav-link">Clubs</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#developments" class="nav-link">Developments</a>
+        <a href="#guidelines" class="nav-link">Guidelines</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="images/homebgvideo.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <div class="hero-content reveal">
+        <p class="eyebrow">DISCOVER THE WORLD ABOVE</p>
+
+        <h1>BEYOND THE<br>
+            <span>SUMMIT</span>
+        </h1>
+
+        <p class="hero-description">
+            Explore the extraordinary world of mountaineering.
+            Discover legendary peaks, master climbing techniques,
+            and experience the spirit of adventure.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#about" class="btn btn-gold">EXPLORE MORE</a>
+            <a href="#gallery" class="btn btn-outline">VIEW GALLERY</a>
+        </div>
+
+        <div class="hero-bottom">
+            <span>01 — THE MOUNTAINS ARE CALLING</span>
+            <span>EST. 2026</span>
+        </div>
+    </div>
+
+    <a href="#about" class="scroll-down">SCROLL TO EXPLORE ↓</a>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+<section class="section about" id="about">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">THE WORLD OF ADVENTURE</p>
+        <h2>WHAT IS <span>MOUNTAINEERING?</span></h2>
+        <p>
+            A journey of courage, endurance and exploration.
+        </p>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-image reveal">
+            <img src="images/intropic.jpg"
+                 alt="Beautiful mountain landscape">
+            <div class="image-label">THE CALL OF THE WILD</div>
+        </div>
+
+        <div class="about-text reveal">
+            <span class="gold-number">01 / INTRODUCTION</span>
+            <h3>More Than Just Climbing</h3>
+
+            <p>
+                Mountaineering is the sport and activity of climbing
+                mountains. It involves physical fitness, technical
+                knowledge, mental strength and careful planning.
+            </p>
+
+            <p>
+                Mountaineers travel through challenging environments
+                including snow-covered peaks, glaciers, rocky terrain
+                and steep mountain faces.
+            </p>
+
+            <p>
+                It combines hiking, rock climbing, ice climbing,
+                navigation, camping and survival skills.
+            </p>
+
+            <a href="#history" class="text-link">DISCOVER ITS HISTORY →</a>
+        </div>
+
+    </div>
+
+    <div class="stats-grid">
+        <div class="stat">
+            <h3>8,849m</h3>
+            <p>Mount Everest Height</p>
+        </div>
+        <div class="stat">
+            <h3>1953</h3>
+            <p>First Confirmed Everest Summit</p>
+        </div>
+        <div class="stat">
+            <h3>14</h3>
+            <p>Eight-Thousanders</p>
+        </div>
+        <div class="stat">
+            <h3>1950</h3>
+            <p>First Annapurna Summit</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- HISTORY -->
+<section class="section dark-section" id="history">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">THE LEGACY OF EXPLORATION</p>
+        <h2>HISTORY OF <span>MOUNTAINEERING</span></h2>
+        <p>From early mountain exploration to modern expeditions.</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item reveal">
+            <span>1786</span>
+            <div>
+                <h3>Mont Blanc Summit</h3>
+                <p>
+                    Jacques Balmat and Michel-Gabriel Paccard
+                    reached the summit of Mont Blanc, an important
+                    milestone in modern mountaineering.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item reveal">
+            <span>1854</span>
+            <div>
+                <h3>Golden Age Begins</h3>
+                <p>
+                    European climbers began exploring and
+                    successfully climbing major Alpine peaks.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item reveal">
+            <span>1950</span>
+            <div>
+                <h3>First 8,000m Peak</h3>
+                <p>
+                    Maurice Herzog and Louis Lachenal reached
+                    Annapurna I, the first confirmed ascent of
+                    an 8,000-metre mountain.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item reveal">
+            <span>1953</span>
+            <div>
+                <h3>Everest Conquered</h3>
+                <p>
+                    Sir Edmund Hillary and Tenzing Norgay
+                    successfully reached the summit of Mount Everest.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item reveal">
+            <span>MODERN ERA</span>
+            <div>
+                <h3>Technology & Exploration</h3>
+                <p>
+                    GPS, satellite communication, advanced clothing
+                    and modern safety equipment transformed
+                    mountaineering.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TYPES AND STYLES -->
+<section class="section" id="styles">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">CHOOSE YOUR CHALLENGE</p>
+        <h2>TYPES & <span>STYLES</span></h2>
+        <p>Different ways to explore the mountains.</p>
+    </div>
+
+    <div class="card-grid">
+
+        <article class="info-card reveal">
+            <img src="images/hiring.jpg"
+                 alt="Mountain hiking">
+            <div class="card-content">
+                <span>01</span>
+                <h3>Hiking & Trekking</h3>
+                <p>
+                    Walking through mountain trails and natural
+                    landscapes over short or extended journeys.
+                </p>
+            </div>
+        </article>
+
+        <article class="info-card reveal">
+            <img src="images/Rock Climbing.jpg"
+                 alt="Rock climbing">
+            <div class="card-content">
+                <span>02</span>
+                <h3>Rock Climbing</h3>
+                <p>
+                    Climbing natural rock formations using ropes,
+                    harnesses, anchors and specialized equipment.
+                </p>
+            </div>
+        </article>
+
+        <article class="info-card reveal">
+            <img src="images/Winter Mountaineering.jpg"
+                 alt="Snow mountain">
+            <div class="card-content">
+                <span>03</span>
+                <h3>Alpine Climbing</h3>
+                <p>
+                    A combination of rock, snow and ice climbing
+                    in high-altitude mountain environments.
+                </p>
+            </div>
+        </article>
+
+        <article class="info-card reveal">
+            <img src="images/Ice Climbing.jpg"
+                 alt="Ice climbing">
+            <div class="card-content">
+                <span>04</span>
+                <h3>Ice Climbing</h3>
+                <p>
+                    Ascending frozen waterfalls and icy mountain
+                    surfaces with ice axes and crampons.
+                </p>
+            </div>
+        </article>
+
+        <article class="info-card reveal">
+            <img src="images/Expedition Climbing.jpg"
+                 alt="Mountain landscape">
+            <div class="card-content">
+                <span>05</span>
+                <h3>Expedition Climbing</h3>
+                <p>
+                    Long and carefully organized journeys to
+                    remote and challenging mountain peaks.
+                </p>
+            </div>
+        </article>
+
+        <article class="info-card reveal">
+            <img src="images/Winter Mountaineering.jpg"
+                 alt="Mountain night">
+            <div class="card-content">
+                <span>06</span>
+                <h3>Winter Mountaineering</h3>
+                <p>
+                    Climbing mountains in winter conditions,
+                    involving snow, ice and extreme cold.
+                </p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- TECHNIQUES -->
+<section class="section dark-section" id="techniques">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">MASTER THE MOUNTAIN</p>
+        <h2>CLIMBING <span>TECHNIQUES</span></h2>
+        <p>Essential skills used by mountaineers.</p>
+    </div>
+
+    <div class="technique-grid">
+
+        <div class="technique reveal">
+            <div class="tech-icon">01</div>
+            <h3>Rope Management</h3>
+            <p>Understanding rope systems, knots, belaying and safe climbing connections.</p>
+        </div>
+
+        <div class="technique reveal">
+            <div class="tech-icon">02</div>
+            <h3>Navigation</h3>
+            <p>Using maps, compasses and GPS devices to plan and follow mountain routes.</p>
+        </div>
+
+        <div class="technique reveal">
+            <div class="tech-icon">03</div>
+            <h3>Ice & Snow Skills</h3>
+            <p>Using crampons, ice axes and appropriate movement techniques on snow and ice.</p>
+        </div>
+
+        <div class="technique reveal">
+            <div class="tech-icon">04</div>
+            <h3>Acclimatization</h3>
+            <p>Allowing the body to adjust gradually to reduced oxygen at higher altitudes.</p>
+        </div>
+
+        <div class="technique reveal">
+            <div class="tech-icon">05</div>
+            <h3>Weather Assessment</h3>
+            <p>Reading forecasts and recognizing changing mountain weather conditions.</p>
+        </div>
+
+        <div class="technique reveal">
+            <div class="tech-icon">06</div>
+            <h3>Emergency Skills</h3>
+            <p>Learning first aid, rescue communication and emergency response procedures.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SHELTERING -->
+<section class="section" id="sheltering">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">REST IN THE WILDERNESS</p>
+        <h2>MOUNTAIN <span>SHELTERING</span></h2>
+        <p>Safe places to rest during mountain expeditions.</p>
+    </div>
+
+    <div class="shelter-grid">
+
+        <div class="shelter-image reveal">
+            <img src="images/MOUNTAIN SHELTERING.jpg"
+                 alt="Mountain camping landscape">
+        </div>
+
+        <div class="shelter-content reveal">
+            <h3>Life Above the Clouds</h3>
+            <p>
+                Proper shelter is essential for protection from
+                wind, snow, rain and extreme temperatures.
+                Mountaineers select shelters according to terrain,
+                weather and expedition requirements.
+            </p>
+
+            <ul class="gold-list">
+                <li>High-altitude expedition tents</li>
+                <li>Mountain huts and refuges</li>
+                <li>Base camps</li>
+                <li>Emergency shelters</li>
+                <li>Snow caves and bivouac shelters</li>
+            </ul>
+
+            <p class="small-note">
+                Always select a safe campsite away from avalanche
+                paths, unstable slopes and other natural hazards.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HAZARDS -->
+
+<section class="section danger-section" id="hazards">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">RESPECT THE MOUNTAIN</p>
+        <h2>MOUNTAIN <span>HAZARDS</span></h2>
+        <p>Knowing mountain dangers helps keep climbers safe.</p>
+    </div>
+
+    <div class="hazard-grid">
+
+        <div class="hazard-card reveal">
+            <span>01</span>
+            <h3>Altitude Sickness</h3>
+            <p>Feeling sick when climbing too high too quickly.</p>
+        </div>
+
+        <div class="hazard-card reveal">
+            <span>02</span>
+            <h3>Avalanches</h3>
+            <p>Large amounts of snow falling quickly down a mountain.</p>
+        </div>
+
+        <div class="hazard-card reveal">
+            <span>03</span>
+            <h3>Extreme Weather</h3>
+            <p>Sudden storms, strong winds, heavy snow and extreme cold.</p>
+        </div>
+
+        <div class="hazard-card reveal">
+            <span>04</span>
+            <h3>Falling Rocks</h3>
+            <p>Rocks falling from mountains can hurt climbers.</p>
+        </div>
+
+        <div class="hazard-card reveal">
+            <span>05</span>
+            <h3>Crevasses</h3>
+            <p>Deep cracks in ice that may be hidden under snow.</p>
+        </div>
+
+        <div class="hazard-card reveal">
+            <span>06</span>
+            <h3>Hypothermia</h3>
+            <p>When the body becomes dangerously cold.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- RECORDS -->
+
+<section class="section dark-section" id="records">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">GREAT CLIMBING ACHIEVEMENTS</p>
+        <h2>WORLD <span>RECORDS</span></h2>
+        <p>Some famous achievements in mountain climbing.</p>
+    </div>
+
+    <div class="records-table-wrapper reveal">
+
+        <table class="records-table">
+            <thead>
+                <tr>
+                    <th>ACHIEVEMENT</th>
+                    <th>PERSON / DETAILS</th>
+                    <th>YEAR</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Highest Mountain</td>
+                    <td>Mount Everest – 8,848.86 m</td>
+                    <td>2020</td>
+                </tr>
+
+                <tr>
+                    <td>First People to Climb Everest</td>
+                    <td>Edmund Hillary & Tenzing Norgay</td>
+                    <td>1953</td>
+                </tr>
+
+                <tr>
+                    <td>First 8,000m Mountain Climbed</td>
+                    <td>Annapurna I – Maurice Herzog & Louis Lachenal</td>
+                    <td>1950</td>
+                </tr>
+
+                <tr>
+                    <td>First Winter Climb of Everest</td>
+                    <td>Leszek Cichy & Krzysztof Wielicki</td>
+                    <td>1980</td>
+                </tr>
+
+                <tr>
+                    <td>First Woman to Climb Everest</td>
+                    <td>Junko Tabei</td>
+                    <td>1975</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p class="small-note">
+            These are important moments in climbing history.
+            New records may be made in the future.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- CLUBS AND ORGANIZATIONS -->
+<section class="section" id="clubs">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">JOIN THE GLOBAL COMMUNITY</p>
+        <h2>CLUBS & <span>ORGANIZATIONS</span></h2>
+        <p>Explore established mountaineering organizations around the world.</p>
+    </div>
+
+    <div class="club-grid">
+
+        <article class="club-card reveal">
+            <span class="club-number">01 / USA</span>
+            <h3>The Mountaineers</h3>
+            <p>Outdoor education, climbing courses and mountain activities.</p>
+            <a href="https://www.mountaineers.org/" target="_blank" rel="noopener">VISIT WEBSITE ↗</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=The+Mountaineers+Seattle+USA"
+               target="_blank" rel="noopener">VIEW LOCATION ↗</a>
+        </article>
+
+        <article class="club-card reveal">
+            <span class="club-number">02 / UK</span>
+            <h3>The Alpine Club</h3>
+            <p>A historic organization dedicated to climbing and alpine exploration.</p>
+            <a href="https://www.alpine-club.org.uk/" target="_blank" rel="noopener">VISIT WEBSITE ↗</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Alpine+Club+London+UK"
+               target="_blank" rel="noopener">VIEW LOCATION ↗</a>
+        </article>
+
+        <article class="club-card reveal">
+            <span class="club-number">03 / NEPAL</span>
+            <h3>Nepal Mountaineering Association</h3>
+            <p>Promotes mountaineering, climbing education and mountain tourism in Nepal.</p>
+            <a href="https://www.nepalmountaineering.org/" target="_blank" rel="noopener">VISIT WEBSITE ↗</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Nepal+Mountaineering+Association+Kathmandu"
+               target="_blank" rel="noopener">VIEW LOCATION ↗</a>
+        </article>
+
+        <article class="club-card reveal">
+            <span class="club-number">04 / SWITZERLAND</span>
+            <h3>UIAA</h3>
+            <p>International organization supporting climbing, mountaineering and safety.</p>
+            <a href="https://www.theuiaa.org/" target="_blank" rel="noopener">VISIT WEBSITE ↗</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=UIAA+Bern+Switzerland"
+               target="_blank" rel="noopener">VIEW LOCATION ↗</a>
+        </article>
+
+    </div>
+
+
+
+</section>
+
+
+<!-- SUCCESS STORIES -->
+
+<!-- ===================================
+     SUCCESS STORIES - ORGANIZED CAMPS
+=================================== -->
+
+<section class="success-section" id="success-stories">
+
+    <div class="section-heading reveal">
+
+        <p class="eyebrow">STORIES THAT INSPIRE</p>
+
+        <h2>EXPEDITION <span>SUCCESS STORIES</span></h2>
+
+        <p>
+            Discover how organized camps, teamwork and
+            determination made historic mountain expeditions successful.
+        </p>
+
+    </div>
+
+
+    <div class="success-grid">
+
+        <!-- EVEREST EXPEDITION -->
+
+        <div class="success-card reveal">
+
+            <img src="images/mounteverst.jpg"
+                 alt="Mount Everest expedition">
+
+            <div>
+
+                <span>1953 • NEPAL • EVEREST EXPEDITION</span>
+
+                <h3>The First Everest Summit</h3>
+
+                <p>
+                    In 1953, Edmund Hillary and Tenzing Norgay
+                    successfully reached the summit of Mount Everest.
+                    Their expedition used an organized system of
+                    base camps and higher camps to support climbers
+                    during their journey.
+                </p>
+
+                <p>
+                    <strong>Camp Organization:</strong>
+                    Climbers established a series of camps at
+                    different elevations. Supplies, oxygen equipment
+                    and climbing teams were moved between camps
+                    to support the final summit attempt.
+                </p>
+
+                <p>
+                    <strong>Success:</strong>
+                    Edmund Hillary and Tenzing Norgay reached
+                    the summit on 29 May 1953.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- K2 EXPEDITION -->
+
+        <div class="success-card reveal">
+
+            <img src="images/k2.jpg"
+                 alt="K2 mountain expedition">
+
+            <div>
+
+                <span>1954 • PAKISTAN • K2 EXPEDITION</span>
+
+                <h3>The First K2 Ascent</h3>
+
+                <p>
+                    In 1954, an Italian expedition successfully
+                    climbed K2 using the Abruzzi Spur route.
+                    The team organized camps along the mountain
+                    to support climbers during their difficult ascent.
+                </p>
+
+                <p>
+                    <strong>Camp Organization:</strong>
+                    The expedition established a base camp and
+                    several higher camps along the climbing route.
+                    Teamwork, equipment transportation and
+                    careful planning helped the climbers progress.
+                </p>
+
+                <p>
+                    <strong>Success:</strong>
+                    Achille Compagnoni and Lino Lacedelli
+                    reached the summit of K2 on 31 July 1954.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- GALLERY -->
+<section class="section dark-section" id="gallery">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">CAPTURE THE ADVENTURE</p>
+        <h2>THE MOUNTAIN <span>GALLERY</span></h2>
+        <p>Beautiful views and unforgettable mountain moments.</p>
+    </div>
+
+   <div class="gallery-grid">
+
+    <img src="images/Alpine Climbing.jpg"
+         alt="Mountain peaks">
+
+    <img src="images/Expedition Climbing.jpg"
+         alt="Expedition climbing">
+
+    <img src="images/Ice Climbing.jpg"
+         alt="Ice climbing">
+
+    <img src="images/Rock Climbing.jpg"
+         alt="Rock climbing">
+
+    <img src="images/Mountain Lake.jpg"
+         alt="Mountain lake">
+
+    <img src="images/MOUNTAIN slide.jpg"
+         alt="Mountain slide">
+
+         <!-- Mounterring Video -->
+</div>
+
+    <div class="video-section reveal">
+        <h3>WATCH THE WORLD OF MOUNTAINEERING</h3>
+        <p>Explore educational and adventure videos.</p>
+
+        <!-- Video  -->
+        <div class="video-wrapper">
+    
+            <video controls width="100%" height="auto">
+    <source src="images/mountainvideo1.mp4" type="video/mp4">
+    Your browser does not support HTML5 video.
+</video>
+        </div>
+          
+    </div>
+
+</section>
+
+
+<!-- LATEST DEVELOPMENTS -->
+
+<section class="section" id="developments">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">THE FUTURE OF EXPLORATION</p>
+        <h2>LATEST <span>DEVELOPMENTS</span></h2>
+        <p>Recent innovations and technological advancements in modern mountaineering (2026).</p>
+    </div>
+
+    <div class="development-grid">
+
+        <!-- DEVELOPMENT 01 -->
+        <article class="development-card reveal">
+            <span>01 / DRONE TECHNOLOGY · 2026</span>
+            <h3>High-Altitude Drone Mapping</h3>
+            <p>
+                In 2026, drones were tested on Mount Everest
+                to map glaciers and dangerous climbing routes.
+                This technology can help expedition teams
+                monitor hazards and plan safer journeys.
+            </p>
+            <a href="https://www.dji.com/media-center/announcements/dji-release-evtol-50"
+               target="_blank" rel="noopener noreferrer">
+                Read More →
+            </a>
+        </article>
+
+        <!-- DEVELOPMENT 02 -->
+        <article class="development-card reveal">
+            <span>02 / RESCUE TECHNOLOGY · 2026</span>
+            <h3>AI-Powered Mountain Rescue</h3>
+            <p>
+                Modern rescue drones use thermal cameras
+                and artificial intelligence to identify
+                possible human locations. They help rescue
+                teams search dangerous areas, even when
+                helicopter access is difficult.
+            </p>
+            <a href="https://www.aboutswitzerland.eda.admin.ch/en/eyes-in-the-sky-how-drones-are-transforming-mountain-rescue-in-switzerland"
+               target="_blank" rel="noopener noreferrer">
+                Read More →
+            </a>
+        </article>
+
+        <!-- DEVELOPMENT 03 -->
+        <article class="development-card reveal">
+            <span>03 / CLIMBING SAFETY · 2026</span>
+            <h3>Smart Rescue Detection Systems</h3>
+            <p>
+                RECCO reflectors are being integrated into
+                mountaineering clothing and equipment.
+                Professional rescue teams can use special
+                detectors to help search for missing people
+                in mountain environments.
+            </p>
+            <a href="https://recco.com/simond-joins-network-of-brands-integrating-recco-technology/"
+               target="_blank" rel="noopener noreferrer">
+                Read More →
+            </a>
+        </article>
+
+        <!-- DEVELOPMENT 04 -->
+        <article class="development-card reveal">
+            <span>04 / SAFETY STANDARDS · 2026</span>
+            <h3>Updated Avalanche Rescue Standards</h3>
+            <p>
+                The UIAA published an updated standard for
+                avalanche rescue probes in May 2026.
+                The new standard is scheduled to become
+                effective in January 2027, improving
+                equipment safety requirements.
+            </p>
+            <a href="https://www.theuiaa.org/documents/safety-standards/UIAA_157-Avalanche-Rescue-Probes-2026.pdf"
+               target="_blank" rel="noopener noreferrer">
+                Read More →
+            </a>
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<!-- GUIDELINES -->
+<section class="guidelines-section" id="guidelines">
+
+    <div class="section-heading reveal">
+        <p class="eyebrow">CLIMB SMART • STAY SAFE</p>
+        <h2>GENERAL <span>GUIDELINES</span></h2>
+        <p>Important principles for a safer mountain adventure.</p>
+    </div>
+
+    <div class="guidelines-content reveal">
+
+        <div class="guideline">
+            <span>01</span>
+            <p>Always plan your expedition before starting the journey.</p>
+        </div>
+
+        <div class="guideline">
+            <span>02</span>
+            <p>Check weather forecasts and mountain conditions.</p>
+        </div>
+
+        <div class="guideline">
+            <span>03</span>
+            <p>Carry appropriate clothing, food, water and equipment.</p>
+        </div>
+
+        <div class="guideline">
+            <span>04</span>
+            <p>Never climb beyond your experience and physical ability.</p>
+        </div>
+
+        <div class="guideline">
+            <span>05</span>
+            <p>Inform someone about your route and expected return time.</p>
+        </div>
+
+        <div class="guideline">
+            <span>06</span>
+            <p>Respect nature and leave no waste behind.</p>
+        </div>
+
+        <div class="guideline">
+            <span>07</span>
+            <p>Learn first aid and basic mountain rescue procedures.</p>
+        </div>
+
+        <div class="guideline">
+            <span>08</span>
+            <p>Turn back when weather or safety conditions become dangerous.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a href="#home" class="footer-logo">
+         ALPINE ASCENTS
+    </a>
+
+    <p>INSPIRE YOUR SPIRIT. CONQUER YOUR LIMITS.</p>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#clubs">Organizations</a>
+        <a href="#guidelines">Guidelines</a>
+    </div>
+
+    <div class="copyright">
+        © 2026 ALPINE ASCENTS. ALL RIGHTS RESERVED.
+        <br>
+        A WORLD OF MOUNTAINEERING AND ADVENTURE.
+    </div>
+
+</footer>
+
+
+<!-- LIVE BOTTOM TICKER -->
+<div class="ticker">
+
+    <div class="ticker-content" id="tickerContent">
+        <span id="dateTime">Loading date and time...</span>
+        <span>✦</span>
+        <span id="location">Detecting location...</span>
+        <span>✦</span>
+        <span>ALPINE ASCENTS — EXPLORE THE EXTRAORDINARY</span>
+        <span>✦</span>
+    </div>
+
+</div>
+
+
+
+<!-- GSAP CORE -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<!-- GSAP SCROLL TRIGGER -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<!-- YOUR JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
